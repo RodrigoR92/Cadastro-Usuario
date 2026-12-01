@@ -1,8 +1,6 @@
 package com.rodrigo.usuarioCadastro.infrastructure.exception;
 
-import javax.security.sasl.AuthenticationException;
-
-public class UnauthorizedException extends AuthenticationException {
+public class UnauthorizedException extends RuntimeException {
 
     public UnauthorizedException(String menssagem) {
         super(menssagem);
