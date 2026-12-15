@@ -7,6 +7,7 @@ services:
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/db_usuario
       SPRING_DATASOURCE_USERNAME: postgres
       SPRING_DATASOURCE_PASSWORD: 6523
+      JWT_SECRET: ${JWT_SECRET:?Defina JWT_SECRET no arquivo .env}
     depends_on:
       db:
         condition: service_healthy
